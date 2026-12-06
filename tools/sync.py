@@ -248,6 +248,11 @@ def candidates_from_mp() -> dict[str, dict]:
             # 多条推送里可能混有视频号等无链接条目，不是文章
             log.info("MP 跳过非文章条目（%s）：%s", name, title or link[:80])
             continue
+        if "tempkey=" in link:
+            # 刚发布的文章可能先以 tempkey 临时令牌链接出现（一次性、会过期，抓取必败），
+            # 正规链接随后会出现在列表里；按标题已能从正规记录抓到，这里直接跳过
+            log.info("MP 跳过 tempkey 临时链接条目：%s", title)
+            continue
         create_time = int(item.get("create_time") or 0)
         published = datetime.fromtimestamp(create_time, tz=TZ_CN).isoformat(
             timespec="seconds") if create_time else ""
