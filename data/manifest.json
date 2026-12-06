@@ -324,6 +324,30 @@
    ],
    "cover": "/images/2026-12/3e4f8e38e829f079.jpg",
    "syncedAt": "2026-12-05T21:31:06+08:00"
+  },
+  "mid:2247484607:1": {
+   "title": "十方上学记｜科技馆里猜一桶乒乓球有多少个，我靠加减一百法最后猜对了",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzIwMjM0NDM1Nw==&mid=2247484607&idx=1",
+   "publishedAt": "",
+   "status": "ok",
+   "error": null,
+   "file": "content/posts/十方上学记｜科技馆里猜一桶乒乓球有多少个，我靠加减一百法最后猜对了.md",
+   "images": [
+    "/images/2026-12/f227c7c7b44ca6c6.jpg"
+   ],
+   "cover": "/images/2026-12/f227c7c7b44ca6c6.jpg",
+   "syncedAt": "2026-12-06T21:30:56+08:00"
+  },
+  "url:http://mp.weixin.qq.com/s?__biz=MzIwMjM0NDM1Nw==&tempkey=MTQwM18xUldTd2doY3VLQjRTcmFwa0hqMXFMWmRqY2N5eGNZcGxpSUhVRFhERThQWVc3YTA2UTlpVENBWHBMTTU3czBpUlVfN2I4YU8yVl9XVnV6bUJvVW9IWElVdWJVaUMzLVZDbmMtU245cjJvcmcxMlp0UjFRaS0zZnZRSGw1QjU4bFl5UnBraGhhRXREUkM2Y1YtNjI2STd0dXd6MWo5MHlWREVwbE1Bfn4%3D&chksm=96e15671a196df67290530f7438481bae4790f9c1ffe54f19efe36283b57f1e3374a6c52f76e#rd": {
+   "title": "十方上学记｜科技馆里猜一桶乒乓球有多少个，我靠加减一百法最后猜对了",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzIwMjM0NDM1Nw==&chksm=96e15671a196df67290530f7438481bae4790f9c1ffe54f19efe36283b57f1e3374a6c52f76e",
+   "publishedAt": "2026-12-06T18:15:00+08:00",
+   "status": "error",
+   "error": "fetch status=error",
+   "file": null,
+   "images": [],
+   "cover": null,
+   "syncedAt": "2026-12-06T21:31:03+08:00"
   }
  }
 }
